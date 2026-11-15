@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1768564909,
-        "narHash": "sha256-Kell/SpJYVkHWMvnhqJz/8DqQg2b6PguxVWOuadbHCc=",
+        "lastModified": 1794537146,
+        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "e4bae1bd10c9c57b2cf517953ab70060a828ee6f",
+        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
         "type": "github"
       },
       "original": {
@@ -19,7 +19,9 @@
     "root": {
       "inputs": {
         "nixpkgs": "nixpkgs",
-        "teros-src": "teros-src"
+        "teros-src": "teros-src",
+        "tipstroke-stable": "tipstroke-stable",
+        "tipstroke-unstable": "tipstroke-unstable"
       }
     },
     "teros-src": {
@@ -36,6 +38,30 @@
         "owner": "khonager",
         "repo": "teros",
         "type": "github"
+      }
+    },
+    "tipstroke-stable": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-xVeai9olxfQaxoSVysIjIM+8Kmd1WYAiA7Q+tI+BkvU=",
+        "type": "file",
+        "url": "https://github.com/khonager/TipStroke/releases/download/linux-stable/tipstroke.json"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/khonager/TipStroke/releases/download/linux-stable/tipstroke.json"
+      }
+    },
+    "tipstroke-unstable": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-zwig9zQhTTwRPzfD3NhDCihUmShnvKmieLGNQc2DkA0=",
+        "type": "file",
+        "url": "https://github.com/khonager/TipStroke/releases/download/linux-unstable/tipstroke.json"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/khonager/TipStroke/releases/download/linux-unstable/tipstroke.json"
       }
     }
   },
