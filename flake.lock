@@ -43,7 +43,7 @@
     "tipstroke-stable": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-xVeai9olxfQaxoSVysIjIM+8Kmd1WYAiA7Q+tI+BkvU=",
+        "narHash": "sha256-Ef+ShNP5B3Y1MrG9GODKRth2uMnBQqXNU7I/Nv0D9KI=",
         "type": "file",
         "url": "https://github.com/khonager/TipStroke/releases/download/linux-stable/tipstroke.json"
       },
@@ -55,7 +55,7 @@
     "tipstroke-unstable": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-zwig9zQhTTwRPzfD3NhDCihUmShnvKmieLGNQc2DkA0=",
+        "narHash": "sha256-Ds1zhZBBSXlPGYLXL1GGBZsyQswqGj1DSALbA5Wnt8o=",
         "type": "file",
         "url": "https://github.com/khonager/TipStroke/releases/download/linux-unstable/tipstroke.json"
       },
